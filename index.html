@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR LIVRE - Saúde e Natureza SP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🌿 <span>AR LIVRE</span></div>
+            <ul class="nav-links">
+                <li><a href="#parques">Parques</a></li>
+                <li><a href="#ciclovias">Ciclovias</a></li>
+                <li><a href="#imc">Calculadora</a></li>
+                <li><a href="#dicas">Saúde</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1>Sinta a Natureza</h1>
+            <p>Os melhores refúgios verdes de São Paulo para sua saúde.</p>
+        </div>
+    </section>
+
+    <section id="parques" class="container">
+        <h2 class="section-title">Guia de Parques e Horários</h2>
+        <div class="carousel-wrapper">
+            <button class="nav-btn prev" id="prevBtn">❮</button>
+            <div class="parque-track-container">
+                <div class="parque-track" id="track"></div>
+            </div>
+            <button class="nav-btn next" id="nextBtn">❯</button>
+        </div>
+    </section>
+
+    <section id="ciclovias" class="section-alt">
+        <div class="container">
+            <div class="ciclovia-card">
+                <span style="font-size: 3.5rem;">🚴‍♂️</span>
+                <h2>Malha Cicloviária de São Paulo</h2>
+                <p>Acesse o mapa oficial com todas as ciclovias e ciclorrotas da capital.</p>
+                <a href="https://www.cetsp.com.br/consultas/bicicleta/mapa-de-infraestrutura-cicloviaria.aspx" target="_blank" class="btn-verde-grande">Ver Mapa Completo (GeoSampa)</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="imc" class="section-white">
+        <div class="imc-full-wrapper">
+            <div class="imc-card">
+                <h2>Calculadora de IMC</h2>
+                <p>Descubra se você está no seu peso ideal.</p>
+                <div class="imc-form">
+                    <input type="number" id="peso" placeholder="Peso (kg)">
+                    <input type="number" id="altura" placeholder="Altura (cm)">
+                    <button class="btn-verde-grande" onclick="calcularIMC()">Calcular Resultado</button>
+                </div>
+                <div id="resultado-imc"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dicas" class="container">
+        <h2 class="section-title">Dicas de Bem-Estar</h2>
+        <div id="dicas-grid" class="grid-info"></div>
+        <button class="btn-verde-pequeno" onclick="carregarDicas()">🔄 Atualizar Dicas</button>
+        
+        <h2 class="section-title" style="margin-top: 60px;">Notícias e Saúde</h2>
+        <div id="news-grid" class="list-news"></div>
+        <button class="btn-verde-pequeno" onclick="carregarNoticias()">🔄 Atualizar Notícias</button>
+    </section>
+
+    <section id="comunidade" class="section-alt">
+        <div class="container">
+            <div class="links-grid">
+                <div class="link-col">
+                    <h3>📚 Blogs de Saúde</h3>
+                    <ul id="blog-links"></ul>
+                </div>
+                <div class="link-col">
+                    <h3>🏁 Corridas & Pedaladas</h3>
+                    <ul id="race-links"></ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prefeitura-footer">
+        <div class="container">
+            <h3>Portal Oficial da Prefeitura de São Paulo</h3>
+            <p>Programas de exercício, bem-estar e saúde física nos parques municipais.</p>
+            <a href="https://www.prefeitura.sp.gov.br/cidade/secretarias/esportes/" target="_blank" class="btn-pref">Acessar Secretaria de Esportes</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>AR LIVRE 🌿 - 2025 | Atividade Física e Natureza</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
